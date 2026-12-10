@@ -1,27 +1,18 @@
 # eBooks
 
-## Report 1
+## Java
 
-```{pdf-embed} https://drive.google.com/file/d/1Ci32j_tk1-vW4e6czE0A0dfubeLvIWRE/preview
+## Spring Boot
+
+### Spring Boot Interview Prep
+
+```{pdf-embed} https://raw.githubusercontent.com/revanna7226/eBooks/main/SpringBootInterviewPrep.pdf
 :height: 500px
-:title: Q1 Report
+:title: Spring Boot Interview Prep
 ```
 
-## Report 2
-
-```{pdf-embed} https://sample-files.com/downloads/documents/pdf/basic-text.pdf
-:height: 500px
-:title: Q2 Report
+```{raw} html
+<iframe
+  src="../../_static/pdfjs-6.5.438-dist/web/viewer.html?file=https://raw.githubusercontent.com/revanna7226/eBooks/main/SpringBootInterviewPrep.pdf"
+  width="100%" height="800px"></iframe>
 ```
-
-```{pdf-embed} https://drive.google.com/file/d/1A2B3C4D5E6F7G8H9I0J/view?usp=sharing
-:height: 650px
-:title: My Google Drive PDF
-```
-
-```{pdf-embed} https://raw.githubusercontent.com/revanna7226/eBooks/main/TCS_Induction_Manual.pdf
-:height: 650px
-:title: My Google Drive PDF
-```
-
-https://raw.githubusercontent.com/revanna7226/eBooks/main/TCS_Induction_Manual.pdf
